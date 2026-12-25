@@ -9,7 +9,6 @@
   "margin-top": 0,
   "margin-left": 0,
   "margin-right": 0,
-
   // Choose the order of the modules
   "modules-left": [
     "group/traym",
@@ -17,7 +16,9 @@
     "hyprland/submap",
     "hyprland/window"
   ],
-  "modules-center": ["custom/image"],
+  "modules-center": [
+    "custom/image"
+  ],
   "modules-right": [
     "custom/spacer1",
     "cpu",
@@ -29,11 +30,11 @@
     "pulseaudio#input",
     "pulseaudio#output",
     "custom/spacer3",
-    "mpd",
+    // "mpd",
     // "idle_inhibitor",
     // "pulseaudio",
     // "network",
-    // "power-profiles-daemon",
+    "power-profiles-daemon",
     "backlight",
     // "keyboard-state",
     "hyprland/language",
@@ -72,7 +73,10 @@
   "hyprland/scratchpad": {
     "format": "{icon} {count}",
     "show-empty": false,
-    "format-icons": ["", ""],
+    "format-icons": [
+      "",
+      ""
+    ],
     "tooltip": true,
     "tooltip-format": "{app}: {title}",
   },
@@ -112,7 +116,10 @@
   "group/traym": {
     "orientation": "horizontal",
     "drawer": {},
-    "modules": ["custom/trayicon", "tray"]
+    "modules": [
+      "custom/trayicon",
+      "tray"
+    ]
   },
   "tray": {
     // "icon-size": 21,
@@ -170,7 +177,11 @@
     "critical-threshold": 80,
     "format-critical": "{temperatureC}°C {icon}",
     "format": "{temperatureC}°C {icon}",
-    "format-icons": ["", "", ""],
+    "format-icons": [
+      "",
+      "",
+      ""
+    ],
   },
   "custom/nvidia": {
     "interval": 4,
@@ -183,7 +194,17 @@
   "backlight": {
     // "device": "acpi_video1",
     "format": "{percent}% {icon}",
-    "format-icons": ["", "", "", "", "", "", "", "", ""],
+    "format-icons": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
   },
   "battery": {
     "states": {
@@ -198,7 +219,13 @@
     "format-alt": "{time} {icon}",
     // "format-good": "", // An empty format will hide the module
     // "format-full": "",
-    "format-icons": ["", "", "", "", ""],
+    "format-icons": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
   },
   "battery#bat2": {
     "bat": "BAT2",
@@ -223,7 +250,13 @@
     "tooltip": "{}",
     "tooltip-format-wifi": "{ifname}\n{essid}\n{signalStrength}% \n{frequency} GHz\n󰇚 {bandwidthDownBits}\n󰕒 {bandwidthUpBits}",
     "tooltip-format-ethernet": "{ifname}\n󰇚 {bandwidthDownBits} \n󰕒 {bandwidthUpBits}",
-    "format-icons": ["󰤫", "󰤟", "󰤢", "󰤥", "󰤨"],
+    "format-icons": [
+      "󰤫",
+      "󰤟",
+      "󰤢",
+      "󰤥",
+      "󰤨"
+    ],
     "states": {
       "normal": 25
     }
@@ -248,7 +281,10 @@
       "phone": "",
       "portable": "",
       "car": "",
-      "default": ["", ""]
+      "default": [
+        "",
+        ""
+      ]
     },
     "on-click": "pactl set-sink-mute @DEFAULT_SINK@ toggle",
     "on-click-right": "pavucontrol",
@@ -281,7 +317,11 @@
       "phone": "",
       "portable": "",
       "car": "",
-      "default": ["", "", ""],
+      "default": [
+        "",
+        "",
+        ""
+      ],
     },
     "on-click": "pavucontrol",
   },
@@ -301,7 +341,7 @@
     "format": "⏻ ",
     "tooltip": false,
     "menu": "on-click",
-    "menu-file": "$HOME/.config/waybar/power_menu.xml", // Menu file in resources folder
+    "menu-file": "$HOME/.config/waybar/power-menu.xml", // Menu file in resources folder
     "menu-actions": {
       "shutdown": "shutdown",
       "reboot": "reboot",
@@ -309,10 +349,10 @@
       "hibernate": "systemctl hibernate",
     },
   },
-	"custom/image": {
-		"format": "      ",
-		"tooltip-format": "BooBa"
-	},
+  "custom/image": {
+    "format": "      ",
+    "tooltip-format": "BooBa"
+  },
   "custom/spacer1": {
     "format": "",
     "tooltip": false

@@ -112,6 +112,7 @@
 #waybar.main #memory.ram,
 #waybar.main #submap,
 #waybar.main #pulseaudio,
+#waybar.main #power-profiles-daemon,
 #waybar.main #temperature,
 #waybar.main #traym,
 #waybar.main #window,
@@ -154,6 +155,7 @@
 #waybar.main #custom-battery,
 #waybar.main #language,
 #waybar.main #backlight,
+#waybar.main #power-profiles-daemon,
 #waybar.main #battery {
   color: @misc;
   background: @background1;
