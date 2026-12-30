@@ -105,6 +105,7 @@
 #waybar.main #network,
 #waybar.main #battery,
 #waybar.main #backlight,
+#waybar.main #bluetooth,
 #waybar.main #clock,
 #waybar.main #cpu,
 #waybar.main #language,
@@ -147,6 +148,7 @@
   background: @background1;
 }
 
+#waybar.main #bluetooth,
 #waybar.main #pulseaudio {
   color: @audio;
   background: @background2;
@@ -256,6 +258,8 @@
 
 /* Main bar warnings */
 /* {{{ */
+#waybar.main #bluetooth.off,
+#waybar.main #bluetooth.disabled,
 #waybar.main #pulseaudio.output.muted,
 #waybar.main #pulseaudio.input.source-muted {
   color: @sepepator;
